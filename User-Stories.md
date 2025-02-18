@@ -3,7 +3,6 @@
 
 This document contains the user stories for the TripWise app, focusing on the MVP features: Trips and Activities.  Each section below corresponds to a specific screen or interaction.
 
-# User Authentication Features
 
 ## Sign Up
 
