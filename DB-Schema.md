@@ -1,7 +1,7 @@
 ## MVP
 
-![image](https://github.com/user-attachments/assets/4af7ed0d-c422-42f2-934e-22dbf94365ba)
+![image](https://github.com/user-attachments/assets/7e65a6b5-c281-45fe-ae68-270206612149)
 
 ## Post MVP
 
-![image](https://github.com/user-attachments/assets/f6abcc33-73d0-42b3-9e1f-9bc3f1bf30e3)
+![image](https://github.com/user-attachments/assets/7c0e1744-81a1-4778-a6eb-e0df831f952c)
