@@ -49,7 +49,7 @@ As a logged-in user, I want to log out via an easy-to-find log-out button on the
 
 
 
-## Home/Screen
+## Home
 
 *   **View Upcoming Trips:**
     *   **As a** user,
@@ -76,7 +76,7 @@ As a logged-in user, I want to log out via an easy-to-find log-out button on the
         **So that** I can remove trips that are no longer relevant.
 
 
-## Create/Edit Trip Screen
+## Create/Edit Trip 
 
 *   **Enter Trip Details:**
     *   **As a** user,
@@ -97,7 +97,7 @@ As a logged-in user, I want to log out via an easy-to-find log-out button on the
         **So that** I can discard any changes and return to the Home/Dashboard screen without creating/updating a trip.
 
 
-## Trip Details Screen
+## Trip Details 
 
 *   **View Trip Overview:**
     *   **As a** user,
@@ -136,7 +136,7 @@ As a logged-in user, I want to log out via an easy-to-find log-out button on the
         **So that** I can remove activities that are no longer relevant.
 
 
-## Create/Edit Activity Screen
+## Create/Edit Activity 
 
 *   **Enter Activity Details:**
     *   **As a** user,
