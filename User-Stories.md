@@ -71,7 +71,7 @@ As a logged-in user, I want to log out via an easy-to-find log-out button on the
 *   **Delete Trip:**
     *   **As a** logged-in user,
         **When I'm on the** Home screen,
-        **I want to** be able to have the option to delete a trip (e.g., via a long press or swipe action on a trip card),
+        **I want to** be able to have the option to delete a trip 
         **So that** I can remove trips that are no longer relevant.
 
 
@@ -131,7 +131,7 @@ As a logged-in user, I want to log out via an easy-to-find log-out button on the
 *   **Delete Activity:**
     *   **As a** logged-in user,
         **When I'm on the** Trip Details screen,
-        **I want to** be able to have the option to delete an activity (e.g., via a long press or swipe action on an activity in the list),
+        **I want to** be able to have the option to delete an activity ,
         **So that** I can remove activities that are no longer relevant.
 
 
