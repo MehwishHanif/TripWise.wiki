@@ -52,25 +52,25 @@ As a logged-in user, I want to log out via an easy-to-find log-out button on the
 
 *   **View Upcoming Trips:**
     *   **As a**  logged-in user,
-        **When I'm on the** Home/Dashboard screen,
+        **When I'm on the** Home screen,
         **I want to** see a list of my upcoming trips, displayed as cards showing the Trip Name, Destination, and Dates,
         **So that** I can quickly access and manage my travel plans.
 
 *   **Create New Trip:**
     *   **As a** logged-in user,
-        **When I'm on the** Home/Dashboard screen,
+        **When I'm on the** Home screen,
         **I want to** be able to tap the "+" button,
         **So that** I can create a new trip.
 
 *   **Navigate to Trip Details:**
     *   **As a** logged-in user,
-        **When I'm on the** Home/Dashboard screen,
+        **When I'm on the**  screen,
         **I want to** be able to tap on a trip card,
         **So that** I can view the details of that trip on the Trip Details screen.
 
 *   **Delete Trip:**
     *   **As a** logged-in user,
-        **When I'm on the** Home/Dashboard screen,
+        **When I'm on the** Home screen,
         **I want to** be able to have the option to delete a trip (e.g., via a long press or swipe action on a trip card),
         **So that** I can remove trips that are no longer relevant.
 
@@ -87,13 +87,13 @@ As a logged-in user, I want to log out via an easy-to-find log-out button on the
     *   **As a** logged-in user,
         **When I'm on the** Create/Edit Trip screen,
         **I want to** be able to tap the "Save" button,
-        **So that** my new trip is created (or existing trip is updated) and I'm returned to the Home/Dashboard screen.
+        **So that** my new trip is created (or existing trip is updated) and I'm returned to the Home screen.
 
 *   **Cancel Trip Creation/Editing:**
     *   **As a** logged-in user,
         **When I'm on the** Create/Edit Trip screen,
         **I want to** be able to tap the "Cancel" button,
-        **So that** I can discard any changes and return to the Home/Dashboard screen without creating/updating a trip.
+        **So that** I can discard any changes and return to the Home screen without creating/updating a trip.
 
 
 ## Trip Details 
