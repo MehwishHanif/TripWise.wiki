@@ -1,5 +1,3 @@
-# Redux State
-
 This document describes the structure and example data of the Redux state for a travel planning application.
 
 ## State Structure
