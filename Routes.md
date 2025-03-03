@@ -4,13 +4,13 @@
 
 ### 📌 Get All Trips  
 **GET** `/api/trips`  
-- Retrieves all **public trips** and the **authenticated user's private trips**.  
+- Retrieves all **trips**.  
 - **Authorization:** ✅ Required  
 
 ### 📌 Get a Single Trip  
 **GET** `/api/trips/:tripId`  
 - Fetches details of a **specific trip** by its ID.  
-- **Authorization:** ✅ Required for private trips  
+- **Authorization:** ✅ Required  
 
 ### 📌 Create a New Trip  
 **POST** `/api/trips`  
@@ -46,7 +46,7 @@
 ### 📌 Get Activities for a Trip  
 **GET** `/api/trips/:tripId/activities`  
 - Retrieves **all activities** associated with a **specific trip**.  
-- **Authorization:** ✅ Required (Only visible for public trips or trips owned by the user)  
+- **Authorization:** ✅ Required   
 
 ### 📌 Add an Activity to a Trip  
 **POST** `/api/trips/:tripId/activities`  
