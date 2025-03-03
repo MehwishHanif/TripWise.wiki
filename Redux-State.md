@@ -37,8 +37,7 @@ The state is organized into the following top-level keys:
       "isPrivate": true,
       "activityIds": ["101", "102"],
       "createdAt": "2024-02-05T14:20:00Z",
-      "updatedAt": "2024-02-10T16:45:00Z",
-      "participantIds": []
+      "updatedAt": "2024-02-10T16:45:00Z"
     },
     "2": {
       "id": "2",
